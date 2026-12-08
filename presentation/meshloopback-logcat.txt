@@ -1,0 +1,7 @@
+--------- beginning of main
+12-01 10:28:09.209  3559  3572 I meshbench: connect_ms=165
+12-01 10:28:29.239  3559  3572 I meshbench: latency_ms min=868 p50=1000 max=1128 n=20
+12-01 10:29:30.212  3559  3572 I meshbench: continuous ops=602 msgs=122 payload_bytes=116332 bytes_per_op=193 cpu_ms=2265 wall_ms=60005 cpu_pct_of_all_cores=0.63
+12-01 10:29:31.241  3559  3572 I meshbench: burst converge_ms=1029 msgs=2 payload_bytes=32893
+12-01 10:29:33.222  3559  3572 I meshbench: kv put_then_delete_round_trip_ms=1981
+12-01 10:29:34.211  3559  3572 I meshbench: events host=pc_CONNECTING;pc_CONNECTED;dc_OPEN join=pc_CONNECTING;pc_CONNECTED;dc_OPEN
